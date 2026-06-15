@@ -1,0 +1,26 @@
+version: '3.8'
+
+# Development docker-compose - minimal services for 4GB RAM
+services:
+  # Backend API only
+  backend:
+    build:
+      context: ../backend
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=sqlite:///./data/legal_ai.db
+      - OLLAMA_BASE_URL=http://host.docker.internal:11434
+      - SECRET_KEY=${SECRET_KEY:-dev-secret-key}
+      - DEBUG=true
+    volumes:
+      - ../backend:/app
+      - ./data:/app/data
+      - ./logs:/app/logs
+    restart: unless-stopped
+    network_mode: host
+
+networks:
+  default:
+    driver: bridge

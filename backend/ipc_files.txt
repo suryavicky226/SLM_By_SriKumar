@@ -1,0 +1,93 @@
+ Volume in drive C is Windows
+ Volume Serial Number is 4888-EF0D
+
+ Directory of C:\Users\Sri Kumar\Documents\CB\backend
+
+14-06-2026  22:47                 0 ipc_files.txt
+               1 File(s)              0 bytes
+
+ Directory of C:\Users\Sri Kumar\Documents\CB\backend\venv\Lib\site-packages\fastapi\middleware\__pycache__
+
+09-06-2026  12:27               276 gzip.cpython-311.pyc
+               1 File(s)            276 bytes
+
+ Directory of C:\Users\Sri Kumar\Documents\CB\backend\venv\Lib\site-packages\fsspec\implementations\__pycache__
+
+02-06-2026  16:37             9,614 zip.cpython-311.pyc
+               1 File(s)          9,614 bytes
+
+ Directory of C:\Users\Sri Kumar\Documents\CB\backend\venv\Lib\site-packages\nltk\parse\__pycache__
+
+09-06-2026  12:25             9,895 bllip.cpython-311.pyc
+               1 File(s)          9,895 bytes
+
+ Directory of C:\Users\Sri Kumar\Documents\CB\backend\venv\Lib\site-packages\pyarrow
+
+09-06-2026  12:25            39,799 ipc.pxi
+09-06-2026  12:25            10,392 ipc.py
+               2 File(s)         50,191 bytes
+
+ Directory of C:\Users\Sri Kumar\Documents\CB\backend\venv\Lib\site-packages\pyarrow\include\arrow
+
+09-06-2026  12:25    <DIR>          ipc
+               0 File(s)              0 bytes
+
+ Directory of C:\Users\Sri Kumar\Documents\CB\backend\venv\Lib\site-packages\pyarrow\include\arrow\dataset
+
+09-06-2026  12:25             4,206 file_ipc.h
+               1 File(s)          4,206 bytes
+
+ Directory of C:\Users\Sri Kumar\Documents\CB\backend\venv\Lib\site-packages\pyarrow\include\arrow\python
+
+09-06-2026  12:25             1,716 ipc.h
+               1 File(s)          1,716 bytes
+
+ Directory of C:\Users\Sri Kumar\Documents\CB\backend\venv\Lib\site-packages\pyarrow\src\arrow\python
+
+09-06-2026  12:25             2,060 ipc.cc
+09-06-2026  12:25             1,716 ipc.h
+               2 File(s)          3,776 bytes
+
+ Directory of C:\Users\Sri Kumar\Documents\CB\backend\venv\Lib\site-packages\pyarrow\tests
+
+09-06-2026  12:25            38,883 test_ipc.py
+               1 File(s)         38,883 bytes
+
+ Directory of C:\Users\Sri Kumar\Documents\CB\backend\venv\Lib\site-packages\pyarrow\tests\__pycache__
+
+09-06-2026  12:25            76,243 test_ipc.cpython-311.pyc
+               1 File(s)         76,243 bytes
+
+ Directory of C:\Users\Sri Kumar\Documents\CB\backend\venv\Lib\site-packages\pyarrow\__pycache__
+
+09-06-2026  12:25            12,368 ipc.cpython-311.pyc
+               1 File(s)         12,368 bytes
+
+ Directory of C:\Users\Sri Kumar\Documents\CB\backend\venv\Lib\site-packages\pygments\lexers\__pycache__
+
+12-06-2026  10:42             5,956 vip.cpython-311.pyc
+               1 File(s)          5,956 bytes
+
+ Directory of C:\Users\Sri Kumar\Documents\CB\backend\venv\Lib\site-packages\starlette\middleware\__pycache__
+
+09-06-2026  12:26             6,974 gzip.cpython-311.pyc
+               1 File(s)          6,974 bytes
+
+ Directory of C:\Users\Sri Kumar\Documents\CB\backend\venv\Lib\site-packages\torch\include\ATen\hip\impl
+
+09-06-2026  12:22               535 HIPCachingAllocatorMasqueradingAsCUDA.h
+               1 File(s)            535 bytes
+
+ Directory of C:\Users\Sri Kumar\Documents\CB\backend\venv\Lib\site-packages\torch\include\torch\csrc
+
+09-06-2026  12:21             3,620 CudaIPCTypes.h
+               1 File(s)          3,620 bytes
+
+ Directory of C:\Users\Sri Kumar\Documents\CB\backend\venv\Lib\site-packages\torch\utils\__pycache__
+
+09-06-2026  12:22             2,988 _zip.cpython-311.pyc
+               1 File(s)          2,988 bytes
+
+     Total Files Listed:
+              18 File(s)        227,241 bytes
+               1 Dir(s)  234,242,600,960 bytes free
